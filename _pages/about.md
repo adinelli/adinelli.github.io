@@ -22,7 +22,8 @@ Kruse</a>.
 
 Previously PhD in the <a
 href='https://sites.google.com/view/theory-of-complex-systems/welcome?authuser=0'>theory
-group</a> of the MSC lab, working under the supervision of <a
+group</a> of the CNRS laboratory Matière et Systèmes Complexes (Paris)
+working under the supervision of <a
 href='https://physics.mit.edu/faculty/julien-tailleur/'>Julien
 Tailleur</a>.
 
